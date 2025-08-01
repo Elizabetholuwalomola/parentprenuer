@@ -1,0 +1,989 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parentpreneur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  background-color: var(--color-bg-light);
+  color: var(--color-primary-text);
+  padding: 14.5px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 100px; /* optional, adds space between logo and nav */
+}
+}
+.logo {
+  margin-right: auto;
+}
+
+.logo img {
+  width: 180px; /* or 150px if 180 still feels large */
+  height: auto;
+  object-fit: contain;
+}
+.main-nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  font-size: 18px;
+  line-height: 27px;
+}
+.btn-contact {
+  background-color: var(--color-accent);
+  color: var(--color-secondary-text);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 27px;
+  padding: 8px 20px;
+  border-radius: 100px;
+  box-shadow: 0px 1px 2px 0px rgba(7, 0, 11, 0.05), inset 0px -2px 1px 0px rgba(0, 0, 0, 0.2), inset 0px 0px 0px 1px rgba(7, 0, 11, 0.15), inset 0px 2px 1px 0px rgba(255, 255, 255, 0.25), inset 0px 32px 24px 0px rgba(255, 255, 255, 0.05);
+  transition: background-color 0.3s;
+}
+.btn-contact:hover {
+    background-color: #006666;
+}
+.mobile-nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+@media (max-width: 1200px) {
+    .main-nav {
+        display: none;
+    }
+    .mobile-nav-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    .mobile-nav-toggle span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background-color: var(--color-primary-text);
+    }
+}
+@media (max-width: 767px) {
+    .btn-contact {
+        display: none;
+    }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  background-color: var(--color-bg-dark);
+}
+.hero-content h1 {
+  font-size: 84px;
+  line-height: 1;
+  letter-spacing: -0.84px;
+  margin-bottom: 24px;
+}
+.hero-content p {
+  font-size: 20px;
+  line-height: 1.5;
+  max-width: 600px;
+}
+.hero-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 600px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .hero-content h1 {
+        font-size: 60px;
+    }
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+@media (max-width: 767px) {
+    .hero-content h1 {
+        font-size: 48px;
+    }
+    .hero-content p {
+        font-size: 18px;
+    }
+}
+
+/* CSS for section section:features */
+.features-section {
+  background-color: var(--color-bg-light-alt);
+  color: var(--color-primary-text);
+}
+.section-title {
+  text-align: center;
+  max-width: 768px;
+  margin: 0 auto 80px;
+}
+.section-title .tagline {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+.section-title h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+  margin-bottom: 24px;
+}
+.section-title .description {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.feature-item {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.feature-item img {
+  width: 48px;
+  height: 48px;
+}
+.feature-item h3 {
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -0.4px;
+}
+.feature-item p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 991px) {
+  .section-title h2 {
+    font-size: 48px;
+  }
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .feature-item h3 {
+    font-size: 32px;
+  }
+}
+
+/* CSS for section section:unlock-potential */
+.unlock-potential-section {
+  background-color: var(--color-bg-darker);
+}
+.unlock-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+.unlock-content h2 {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.48px;
+}
+.unlock-content > p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.benefits-list img {
+  width: 16px;
+  height: 16px;
+}
+.unlock-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 640px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .unlock-content {
+        align-items: center;
+        text-align: center;
+    }
+    .benefits-list li {
+        text-align: left;
+    }
+    .unlock-content h2 {
+        font-size: 40px;
+    }
+}
+
+/* CSS for section section:not-alone */
+.not-alone-section {
+  background-color: var(--color-bg-darker);
+}
+.not-alone-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+.not-alone-content > img {
+  width: 80px;
+  height: 80px;
+}
+.not-alone-content h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.not-alone-content p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.not-alone-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 640px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .not-alone-content {
+        align-items: center;
+        text-align: center;
+    }
+    .not-alone-content h2 {
+        font-size: 48px;
+    }
+}
+
+/* CSS for section section:create-page */
+.create-page-section {
+  background-color: var(--color-bg-dark-gray);
+}
+.create-page-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+.create-page-content .tagline {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.create-page-content h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+  margin-bottom: 8px;
+}
+.create-page-content > p {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+.sub-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  width: 100%;
+  text-align: left;
+}
+.sub-feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.sub-feature-item h3 {
+  font-size: 26px;
+  line-height: 1.1;
+  letter-spacing: -0.26px;
+}
+.sub-feature-item p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.create-page-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 640px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .create-page-content {
+        align-items: center;
+        text-align: center;
+    }
+    .sub-features-grid {
+        text-align: center;
+    }
+    .create-page-content h2 {
+        font-size: 48px;
+    }
+}
+@media (max-width: 576px) {
+    .sub-features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CSS for section section:gamify-growth */
+.gamify-growth-section {
+  background-color: var(--color-bg-darker);
+}
+.gamify-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+.gamify-content h2 {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.48px;
+}
+.gamify-content > p {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.sub-feature-item-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+.sub-feature-item-icon img {
+  width: 48px;
+  height: 48px;
+}
+.sub-feature-item-icon h3 {
+  font-size: 26px;
+  line-height: 1.1;
+  letter-spacing: -0.26px;
+}
+.sub-feature-item-icon p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.gamify-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 640px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .gamify-content {
+        align-items: center;
+        text-align: center;
+    }
+    .sub-feature-item-icon {
+        align-items: center;
+    }
+    .gamify-content h2 {
+        font-size: 40px;
+    }
+}
+
+/* CSS for section section:build-audience */
+.build-audience-section {
+  background-color: var(--color-bg-darker);
+}
+.build-audience-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+.build-audience-content h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.build-audience-content p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.build-audience-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 640px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .build-audience-content {
+        align-items: center;
+        text-align: center;
+    }
+    .build-audience-content h2 {
+        font-size: 48px;
+    }
+}
+
+/* CSS for section section:testimonials */
+.testimonials-section {
+  background-color: var(--color-bg-light-alt);
+  color: var(--color-primary-text);
+}
+.testimonials-section .section-title {
+  max-width: 768px;
+  margin-bottom: 80px;
+  text-align: left;
+}
+.testimonials-section .section-title h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.testimonial-card > img {
+  width: 116px;
+  height: 19px;
+}
+.testimonial-card blockquote {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.1;
+  letter-spacing: -0.26px;
+  margin: 0;
+}
+.author {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.author img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+.author p {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 991px) {
+    .testimonials-section .section-title {
+        text-align: center;
+    }
+    .testimonials-section .section-title h2 {
+        font-size: 48px;
+    }
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+    .testimonial-card {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* CSS for section section:the-book */
+.the-book-section {
+  background-color: var(--color-bg-darker);
+}
+.the-book-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+.the-book-content .tagline {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.the-book-content h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+  margin-bottom: 8px;
+}
+.the-book-content .description,
+.the-book-content .details {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.the-book-content .details {
+    margin-top: 8px;
+}
+.the-book-image img {
+  border-radius: 16px;
+  width: 600px;
+  height: 640px;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+    .the-book-content {
+        align-items: center;
+        text-align: center;
+    }
+    .the-book-content .details {
+        text-align: left;
+    }
+    .the-book-content h2 {
+        font-size: 48px;
+    }
+}
+
+/* CSS for section section:cta */
+.cta-section {
+  background-image: url('images/da016aa4de6ba8d0c4bba0f4655a9c3ede655eff.png');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-top: 104px;
+}
+.cta-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 768px;
+}
+.cta-container h2 {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.cta-container > p {
+  font-size: 20px;
+  line-height: 1.5;
+  max-width: 768px;
+}
+.subscribe-form {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+.subscribe-form input {
+  width: 318px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 18px;
+  color: var(--color-secondary-text);
+}
+.subscribe-form input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+.subscribe-form button {
+  background-color: #f2f2f2;
+  color: var(--color-primary-text);
+  font-size: 18px;
+  font-weight: 500;
+  padding: 10px 24px;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 1px 2px 0px rgba(7, 0, 11, 0.05), inset 0px -2px 1px 0px rgba(0, 0, 0, 0.2), inset 0px 0px 0px 1px rgba(7, 0, 11, 0.15), inset 0px 2px 1px 0px rgba(255, 255, 255, 0.25), inset 0px 32px 24px 0px rgba(255, 255, 255, 0.05);
+  transition: background-color 0.3s;
+}
+.subscribe-form button:hover {
+    background-color: #e0e0e0;
+}
+.terms {
+  font-size: 12px;
+  line-height: 1.5;
+  max-width: 513px;
+}
+@media (max-width: 991px) {
+    .cta-container h2 {
+        font-size: 48px;
+    }
+}
+@media (max-width: 576px) {
+    .subscribe-form {
+        flex-direction: column;
+        width: 100%;
+    }
+    .subscribe-form input {
+        width: 100%;
+    }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: var(--color-bg-darker);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.site-footer .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.footer-logo img {
+  width: 84px;
+  height: 44px;
+  object-fit: contain;
+}
+.footer-nav {
+  display: flex;
+  gap: 32px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+.social-links a {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+.footer-divider {
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 0;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.footer-legal-nav {
+  display: flex;
+  gap: 24px;
+}
+@media (max-width: 1200px) {
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+@media (max-width: 767px) {
+    .site-footer .container {
+        gap: 40px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .footer-legal-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="container header-container">
+    <a href="#" class="logo">
+      <img src="images/8aacc932475a6bca353124f7113e5db702fb3418.png" alt="Parentpreneur Logo">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#create-page">How it works</a></li>
+        <li><a href="#gamify-growth">Gamify Growth</a></li>
+        <li><a href="#the-book">The Book</a></li>
+        <li><a href="#testimonials">Community</a></li>
+        <li><a href="#the-book">Our Book</a></li>
+      </ul>
+    </nav>
+    <a href="#cta" class="btn-contact">Contact Us</a>
+    <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="hero-content">
+        <h1>Build with parents who understand your journey.</h1>
+        <p>You're not lazy; you're juggling two demanding roles. Parentpreneur IO empowers solo founders with kids to automate processes, grow their ventures, and maintain sanity.</p>
+      </div>
+      <div class="hero-image">
+        <img src="images/f468d1f22ec240cbcc29bba84a5e9ce1d99059bf.png" alt="Family baking together, covered in flour and smiling.">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="features" class="features-section">
+  <div class="container">
+    <div class="section-title">
+      <p class="tagline">Features</p>
+      <h2>Discover What You’ll Gain as a Parentpreneur</h2>
+      <p class="description">Unlock the potential of your entrepreneurial journey with our tailored resources designed for busy parents. From automation to community support, we provide the tools you need to thrive.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item">
+        <img src="images/9208_55383.svg" alt="AI Workflows Icon">
+        <h3>AI Workflows for Effortless Management</h3>
+        <p>Streamline your content, marketing, and admin tasks with our intelligent workflows.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9208_55387.svg" alt="Community Icon">
+        <h3>Join a Supportive Founder-Parent Community</h3>
+        <p>Connect with fellow parentpreneurs who understand your journey.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9208_55391.svg" alt="Growth Hacks Icon">
+        <h3>Weekly Growth Hacks for Startups</h3>
+        <p>Receive actionable insights and strategies to accelerate your business growth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="unlock-potential" class="unlock-potential-section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="unlock-content">
+        <h2>Unlock Your Potential: Streamline Your Journey as a Parentpreneur</h2>
+        <p>Parentpreneur IO empowers you to automate tedious tasks and focus on what truly matters. With our innovative tools and supportive community, you can build your business while juggling the demands of parenthood.</p>
+        <ul class="benefits-list">
+          <li><img src="images/9208_56249.svg" alt="Automate icon"><span>Automate the mundane and reclaim your time.</span></li>
+          <li><img src="images/9208_56253.svg" alt="Productivity icon"><span>Utilize smart tools to enhance your productivity.</span></li>
+          <li><img src="images/9208_56257.svg" alt="Feedback icon"><span>Get real feedback from fellow parent-builders.</span></li>
+        </ul>
+      </div>
+      <div class="unlock-image">
+        <img src="images/9b07fcd91240435454efb27481145b0f79883ca3.png" alt="Happy family with two children outdoors.">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="not-alone" class="not-alone-section">
+  <div class="container">
+    <div class="two-col-layout reverse-on-mobile">
+      <div class="not-alone-image">
+        <img src="images/9a852df89760c5c75ab18986a3d14e4df710dd6e.png" alt="Father playing guitar for his two children on a couch.">
+      </div>
+      <div class="not-alone-content">
+        <img src="images/9208_56307.svg" alt="Journey icon">
+        <h2>You’re Not Alone in This Journey</h2>
+        <p>Balancing parenting and entrepreneurship can feel overwhelming, but you’re not behind. We provide the systems and support you need to thrive in both roles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="create-page" class="create-page-section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="create-page-content">
+        <p class="tagline">Free</p>
+        <h2>Create Your Parentpreneur Page Today</h2>
+        <p>Track your goals, celebrate your wins, and share updates with ease. Build in public or private, ensuring you maintain momentum without burnout.</p>
+        <div class="sub-features-grid">
+          <div class="sub-feature-item">
+            <h3>Track Progress</h3>
+            <p>Stay organized and motivated as you build your business alongside your family.</p>
+          </div>
+          <div class="sub-feature-item">
+            <h3>Build Together</h3>
+            <p>Collaborate with fellow parentpreneurs and share your journey for mutual support.</p>
+          </div>
+        </div>
+      </div>
+      <div class="create-page-image">
+        <img src="images/87cab3bb946ca08e440b2fd5b4c6b52ac7871ce4.png" alt="Mother and daughter gardening together, smiling.">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="gamify-growth" class="gamify-growth-section">
+  <div class="container">
+    <div class="two-col-layout reverse-on-mobile">
+      <div class="gamify-image">
+        <img src="images/5f7cad3699b6648af1476cdf1cd0e9db021fff04.png" alt="Father and son looking up at the sky at night.">
+      </div>
+      <div class="gamify-content">
+        <h2>Transform Your Journey: Gamify Your Growth and Celebrate Every Milestone</h2>
+        <p>Launching a business while parenting can be challenging, but it can also be rewarding. With our gamified growth system, every small win counts and keeps you motivated.</p>
+        <div class="sub-features-grid">
+          <div class="sub-feature-item-icon">
+            <img src="images/9208_56357.svg" alt="Earn Points Icon">
+            <h3>Earn Points</h3>
+            <p>Track your progress visually and celebrate each step of your entrepreneurial journey.</p>
+          </div>
+          <div class="sub-feature-item-icon">
+            <img src="images/9208_56361.svg" alt="Celebrate Wins Icon">
+            <h3>Celebrate Wins</h3>
+            <p>Win streaks and badges make your achievements feel rewarding and keep you engaged.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="build-audience" class="build-audience-section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="build-audience-content">
+        <h2>Build What Your Audience Loves</h2>
+        <p>Our toolkits and templates are designed with parentpreneurs in mind. Experience campaigns that resonate with your audience, all while balancing parenting and entrepreneurship.</p>
+      </div>
+      <div class="build-audience-image">
+        <img src="images/165dc9a912e67e637308978442f819ff245db6a0.png" alt="Mother and child writing or drawing together, smiling.">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Testimonials from Parentpreneurs on the Front Lines</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <img src="images/9208_56384.svg" alt="5 stars rating">
+        <blockquote>“After becoming a dad, I had to let go of ‘work hours.’ Now I build automation that runs whenever the baby throws a curveball.”</blockquote>
+        <div class="author">
+          <img src="images/9208_56392.svg" alt="Avatar of David Yu">
+          <p>David Yu</p>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="images/9208_56399.svg" alt="5 stars rating">
+        <blockquote>“Building a business while raising a family isn’t a conflict, it’s a calling. Legacy doesn’t shout. It shows up every day and builds.”</blockquote>
+        <div class="author">
+          <img src="images/9208_56407.svg" alt="Avatar of Simon Vandi">
+          <p>Simon Vandi</p>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="images/9208_56414.svg" alt="5 stars rating">
+        <blockquote>“I set out to make a cute video for my kids. It became a brand—built with their voices, our moments, and 23 days squeezed between deadlines and meltdowns.”</blockquote>
+        <div class="author">
+          <img src="images/9208_56422.svg" alt="Avatar of Sana Choudary">
+          <p>Sana Choudary</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="the-book" class="the-book-section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="the-book-content">
+        <p class="tagline">The Parentpreneurs Book</p>
+        <h2>The No-BS Guide to Building While Raising Kids</h2>
+        <p class="description">This isn’t another book full of startup clichés. It’s real strategies from a founder-dad who built during nap time, grocery runs, and after bedtime.</p>
+        <p class="details">
+          What’s inside:<br><br>
+          1. Tactics to launch smart without investors<br>
+          2. Tools to automate 80% of your business<br>
+          3. Systems to stop the chaos and reclaim your time<br>
+          4. Stories from the trenches and much more
+        </p>
+      </div>
+      <div class="the-book-image">
+        <img src="images/a9da411795341deb278eda4713f8054cd5caf72b.png" alt="Cover of The Parentpreneurs Book by Amaete Umanah">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="cta" class="cta-section">
+  <div class="container cta-container">
+    <h2>Stay Connected with Parentpreneurs</h2>
+    <p>Join over 1,000 parentpreneurs leveraging AI and community for smarter business growth.</p>
+    <form class="subscribe-form">
+      <input type="email" placeholder="Your Email Here">
+      <button type="submit">Subscribe Now</button>
+    </form>
+    <p class="terms">By clicking Subscribe Now, you agree to our Terms and Conditions.</p>
+  </div>
+</section>
+<footer id="footer" class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="images/234a3f0c32bc4c51e8328728c65c75c7395a9a69.png" alt="Parentpreneur.io Logo">
+      </div>
+      <nav class="footer-nav">
+        <a href="#">About Us</a>
+        <a href="#the-book">Our Book</a>
+        <a href="#cta">Contact Us</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy Policy</a>
+      </nav>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/company/parentpreneurio" target="_blank" rel="noopener noreferrer">
+          <img src="images/9208_56166.svg" alt="LinkedIn"></a>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>© 2025 Parentpreneur.io. All rights reserved.</p>
+      <nav class="footer-legal-nav">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
